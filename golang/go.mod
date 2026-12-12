@@ -1,14 +1,12 @@
 module github.com/example/hyperliquid-grpc
 
-go 1.24.0
-
-toolchain go1.24.1
+go 1.25
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.24.0
 	github.com/aws/aws-sdk-go-v2/config v1.26.0
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.47.0
-	github.com/klauspost/compress v1.17.4
+	github.com/klauspost/compress v1.20.2
 	google.golang.org/grpc v1.79.2
 	google.golang.org/protobuf v1.36.11
 )
